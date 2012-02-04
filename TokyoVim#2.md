@@ -8,6 +8,7 @@
 
 ## 参加者の声
 
+* @kana1: https://github.com/kana/vim-doc/compare/20be14112a...69e64d6802
 * ...
 
 
