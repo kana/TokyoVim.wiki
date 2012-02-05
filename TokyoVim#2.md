@@ -9,6 +9,7 @@
 ## 参加者の声
 
 * @kana1: https://github.com/kana/vim-doc/compare/20be14112a...69e64d6802
+* @saihoooooooo: http://d.hatena.ne.jp/saihoooooooo/20120205/1328422573
 * ...
 
 
