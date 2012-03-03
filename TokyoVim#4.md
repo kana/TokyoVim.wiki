@@ -9,7 +9,7 @@
 ## 参加者の声
 
 * [@kana1](http://twitter.com/kana1): [DataMapper](http://datamapper.org/getting-started.html)を軽く触っただけでバッテリーが尽きた。次はACアダプターを忘れないようにしたい……
-* ...: ...
+* [@ShougoMatsu](http://twitter.com/ShougoMatsu):  githubのIssuesの消化、unite.vimにsourceの追加、バグ報告への対応。5時間が過ぎるのがあっという間でした……。
 
 
 
