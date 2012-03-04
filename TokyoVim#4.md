@@ -18,7 +18,8 @@
 * [@potix2](http://twitter.com/potix2): php用のリファクタリングプラグインの作成。[vim-ruby-refactoring](https://github.com/ecomba/vim-ruby-refactoring)というプラグインがあったのでそれのPHP版を作成する方針で鋭意製作中。
 * [@kashew_nuts](http://twitter.com/kashew_nuts):
   * _vimrc の整理をした後、NeoBundle.vimで VM 上の Windows7 に Vim 環境を構築しました。
-  * %!xxd と vinarise と戯れました。
+  * %!xxd、 vinarise と戯れました。
+
 ## KPT
 
 ### Keep
