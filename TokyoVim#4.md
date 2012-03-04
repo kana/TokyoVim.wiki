@@ -20,6 +20,10 @@
   * _vimrc の整理をした後、NeoBundle.vimで VM 上の Windows7 に Vim 環境を構築しました。
   * %!xxd、 vinarise と戯れました。
 
+* [@i47_rozary](http://twitter.com/i47_rozary): あっという間の5時間でした。
+  * vimでスライドショーなvroomを動かしてみた。vroomの表記まで把握するまで進められて満足。
+  * vim単体で使うことが多かったので、pluginの話題などに触れられたのでよかった。git cloneしまくったのはいい思い出。
+
 ## KPT
 
 ### Keep
