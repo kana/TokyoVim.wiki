@@ -14,6 +14,7 @@
 * [@basyura](http://twitter.com/basyura): http://d.hatena.ne.jp/basyura/20120303/p1
   * tweetvim でバッファを分割してから表示するオプションを追加
   * tweetvim で検索した時に次ページが表示できていなかった不具合を直した
+* [@hdk_2](http://twitter.com/hdk_2): vi 互換モードのバグ探し、. 関連の挙動で他にも怪しいところがあるんじゃないかと思いましたが、あらたなバグはみつかりませんでした。それで、set showmode 時に INSERT と REPLACE しか出ない原因を探しました。グローバル変数 State を見て、REPLACE か INSERT かを表示しているようです。そこに append, open, replace 1 char 等のためのビットを追加すれば表示は可能ということかもしれませんがためしていません。
 
 ## KPT
 
