@@ -1,6 +1,6 @@
 ## 概要
 
-* 2012-03-03 13:00〜18:00
+* 2012-03-03 13:00?18:00
 * [参加登録](http://partake.in/events/ad1f64a2-56fc-4e43-a187-f7a2e6695296)
 
 
@@ -19,10 +19,10 @@
 * [@kashew_nuts](http://twitter.com/kashew_nuts):
   * _vimrc の整理をした後、NeoBundle.vimで VM 上の Windows7 に Vim 環境を構築しました。
   * %!xxd、 vinarise と戯れました。
-
 * [@i47_rozary](http://twitter.com/i47_rozary): あっという間の5時間でした。
   * vimでスライドショーなvroomを動かしてみた。vroomの表記まで把握するまで進められて満足。
   * vim単体で使うことが多かったので、pluginの話題などに触れられたのでよかった。git cloneしまくったのはいい思い出。
+* [@choplin](http://twitter.com/choplin): NeoBundleInstall!では全部のプラグインが対象になってしまい、かなり時間がかかってしまっていたので、リモートとローカルに差がある時だけpullする機能をつけようと考えていた。が、"git ls-remote --heads origin" でローカルのhashと一致しているかどうか調べる方向で実装してみたところ、かえってパフォーマンスが悪くなってしまい断念。git使いの方もっといい方法があれば教えて下さい。
 
 ## KPT
 
