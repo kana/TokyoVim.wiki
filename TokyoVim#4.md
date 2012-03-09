@@ -15,7 +15,7 @@
   * tweetvim でバッファを分割してから表示するオプションを追加
   * tweetvim で検索した時に次ページが表示できていなかった不具合を直した
 * [@hdk_2](http://twitter.com/hdk_2): vi 互換モードのバグ探し、. 関連の挙動で他にも怪しいところがあるんじゃないかと思いましたが、あらたなバグはみつかりませんでした。それで、set showmode 時に INSERT と REPLACE しか出ない原因を探しました。グローバル変数 State を見て、REPLACE か INSERT かを表示しているようです。そこに append, open, replace 1 char 等のためのビットを追加すれば表示は可能ということかもしれませんがためしていません。
-* [@potix2](http://twitter.com/potix2): php用のリファクタリングプラグインの作成。[vim-ruby-refactoring](https://github.com/ecomba/vim-ruby-refactoring)というプラグインがあったのでそれのPHP版を作成する方針で鋭意製作中。
+* [@potix2](http://twitter.com/potix2): php用のリファクタリングプラグインの作成。[vim-ruby-refactoring](https://github.com/ecomba/vim-ruby-refactoring)というプラグインがあったのでそれのPHP版を作成する方針で鋭意製作中。(追記:3/10 低機能ながら公開できる状態になりました[vim-phprefactor](https://github.com/potix2/vim-phprefactor))
 * [@kashew_nuts](http://twitter.com/kashew_nuts):
   * _vimrc の整理をした後、NeoBundle.vimで VM 上の Windows7 に Vim 環境を構築しました。
   * %!xxd、 vinarise と戯れました。
