@@ -1,0 +1,14 @@
+GitHub's AsciiDoc rendering seems to be odd for me.
+This is a test for the rendering problem.
+
+----
+foo
+bar
+baz
+----
+
+  foo
+  bar
+  baz
+
+fin.
