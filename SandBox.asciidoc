@@ -1,7 +1,7 @@
 GitHub's AsciiDoc rendering seems to be odd for me.
 This is a test for the rendering problem.
 
-## ----
+== ----
 
 ----
 foo
@@ -9,16 +9,34 @@ bar
 baz
 ----
 
-## "  "
+== "  "
 
   foo
   bar
   baz
 
-## ....
+== ....
 
 ....
 foo
 bar
 baz
 ....
+
+
+== ---- + [source]
+
+[source]
+----
+def foo():
+  return 123
+----
+
+
+== ---- + [source,python]
+
+[source,python]
+----
+def foo():
+  return 123
+----
