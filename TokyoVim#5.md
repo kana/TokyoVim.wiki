@@ -8,7 +8,7 @@
 
 ## 参加者の声
 
-* [@kana1](http://twitter.com/kana1): ...
+* [@kana1](http://twitter.com/kana1): [Practical Vim](http://pragprog.com/book/dnvim/practical-vim)のドラフトのレビューと[vim-smartinputの整備](https://github.com/kana/vim-smartinput/compare/0.0.3...0.0.4)を少々。あと[Visual-block Insert中に `<C-o>` を使うと痛い目を見る](https://github.com/kana/vim-smartinput/commit/34bbaa0a7e55fe6331b033d110197932ad36450e)ことも学びました。
 * ...: ...
 
 
@@ -18,12 +18,15 @@
 
 ### Keep
 
+* 高度に集中せざるを得ない雰囲気。
 * ...
 
 ### Problem
 
+* 黙々しすぎて参加者間の交流があまりなかった。
 * ...
 
 ### Try
 
+* Vim限定山手線ゲーム(via @thinca)
 * ...
