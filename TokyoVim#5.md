@@ -12,6 +12,7 @@
 * [@dice_zu](http://twitter.com/dice_zu): 今日はずっともくもくしていた結果、vimの起動時間を50%ほど短縮することができました。
 http://daisuzu.hatenablog.com/entry/2012/04/07/223933
 * [@ebc_2in2crc](http://twitter.com/ebc_2in2crc): .vimrc の整理と新しいプラグインの導入をしました。もくもくした雰囲気に呑まれたおかげで（？）.vimrc をかなり整理できたと思います。
+* [@yomi322](http://twitter.com/yomi322): @kana1さんのvimrcを読みつつ、自分のvimrcを整理しました。コマンドなどのhelpを読んでvim力上がった気がします。
 
 * ...: ...
 
