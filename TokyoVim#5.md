@@ -13,6 +13,7 @@
 http://daisuzu.hatenablog.com/entry/2012/04/07/223933
 * [@ebc_2in2crc](http://twitter.com/ebc_2in2crc): .vimrc の整理と新しいプラグインの導入をしました。もくもくした雰囲気に呑まれたおかげで（？）.vimrc をかなり整理できたと思います。
 * [@yomi322](http://twitter.com/yomi322): @kana1さんのvimrcを読みつつ、自分のvimrcを整理しました。コマンドなどのhelpを読んでvim力上がった気がします。
+* [@jailbreak23](http://twitter.com/jailbreak23): さまざまな匠のvimrcを読みつつ、自分のvimrcを整理しました。Vim戦闘力アップを目下の目標とします。
 
 * ...: ...
 
@@ -25,12 +26,13 @@ http://daisuzu.hatenablog.com/entry/2012/04/07/223933
 
 * 高度に集中せざるを得ない雰囲気。
 * ごく自然にもくもく状態に入っていける空気。
-* ...
+* 「もくもく」と表現される緊張とリラックスの狭間。
+...
 
 ### Problem
 
 * 黙々しすぎて参加者間の交流があまりなかった。
-* ...
+...
 
 ### Try
 
