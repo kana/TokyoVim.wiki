@@ -15,6 +15,7 @@ http://daisuzu.hatenablog.com/entry/2012/04/07/223933
 * [@yomi322](http://twitter.com/yomi322): @kana1さんのvimrcを読みつつ、自分のvimrcを整理しました。コマンドなどのhelpを読んでvim力上がった気がします。
 * [@jailbreak23](http://twitter.com/jailbreak23): さまざまな匠のvimrcを読みつつ、自分のvimrcを整理しました。Vim戦闘力アップを目下の目標とします。
 * [@basyura](http://twitter.com/basyura): unite plugin for redmine の [unite-yarm](https://github.com/basyura/unite-yarm) の json 対応をしました (json branch)。 http://d.hatena.ne.jp/basyura/20120408/p1
+* [@thinca](http://twitter.com/thinca): 溜まってるタスクを消化しようとしてあまりできてなかったり。みんながもくもくすぎて後半そわそわしちゃったのは内緒。
 
 * ...: ...
 
