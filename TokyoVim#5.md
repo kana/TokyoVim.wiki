@@ -14,6 +14,7 @@ http://daisuzu.hatenablog.com/entry/2012/04/07/223933
 * [@ebc_2in2crc](http://twitter.com/ebc_2in2crc): .vimrc の整理と新しいプラグインの導入をしました。もくもくした雰囲気に呑まれたおかげで（？）.vimrc をかなり整理できたと思います。
 * [@yomi322](http://twitter.com/yomi322): @kana1さんのvimrcを読みつつ、自分のvimrcを整理しました。コマンドなどのhelpを読んでvim力上がった気がします。
 * [@jailbreak23](http://twitter.com/jailbreak23): さまざまな匠のvimrcを読みつつ、自分のvimrcを整理しました。Vim戦闘力アップを目下の目標とします。
+* [@basyura](http://twitter.com/basyura): unite plugin for redmine の [unite-yarm](https://github.com/basyura/unite-yarm) の json 対応をしました (json branch)。 http://d.hatena.ne.jp/basyura/20120408/p1
 
 * ...: ...
 
@@ -38,4 +39,6 @@ http://daisuzu.hatenablog.com/entry/2012/04/07/223933
 
 * Vim限定山手線ゲーム(via @thinca)
 * お菓子やお茶で心も脳みそも栄養補給はどうか。
+* 15:00 ぐらいに 1 分 〜 3分 ぐらいで途中経過を発表して、17:00 ぐらいにまた 1 分 〜 3 分 ぐらいで成果を発表するのはどうだろうか。ぬるっと交流できそう。(@basyura)
+
 * ...
