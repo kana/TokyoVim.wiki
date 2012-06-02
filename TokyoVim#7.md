@@ -16,6 +16,8 @@
 
 * [@dice_zu](http://twitter.com/dice_zu): AndroidとWindowsで同じvimrcが使えるようになりました。
 
+* [@umiyosh](http://twitter.com/dice_zu): 使い方がわかってないpluginの使い方を理解したり、使わなさそうなpluginを消したり、pluginの設定を追加したりしました。@thincaさんに教えてもらったやりかたで英単語をさっくり引けるようになりました。あと40個くらいわってないのがありますががんがります。
+
 * ...: ...
 
 
@@ -30,8 +32,10 @@
 ### Problem
 
 * 静かすぎ
+* 寡黙すぎた。俺(@umiyosh)が＞＜
 
 ### Try
 
 * プロジェクターの有効活用。
 * もうちょっとしゃべる
+* ちょくせつ聞く
