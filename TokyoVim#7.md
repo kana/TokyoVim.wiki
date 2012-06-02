@@ -14,6 +14,8 @@
 
 * 私のGentoo力が足りないばかりにネットに繋げなかったので細かいタスクを消化してました([成果1](https://github.com/thinca/vim-showtime/compare/04ad2ca11b...0af4b1cc57) [成果2](https://github.com/thinca/vim-quickrun/commit/b35e8ec14ac6acc7cec6ca24c89f2a7a9a11290a) [成果3](https://github.com/thinca/vim-template/compare/95161c07b3...24687c1a59))。みんなもうちょっとしゃべってもバチは当たらないかと思います。
 
+* [@dice_zu](http://twitter.com/dice_zu): AndroidとWindowsで同じvimrcが使えるようになりました。
+
 * ...: ...
 
 
