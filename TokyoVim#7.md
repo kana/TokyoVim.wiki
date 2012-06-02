@@ -18,7 +18,7 @@
 
 * [@umiyosh](http://twitter.com/umiyosh): 使い方がわかってないpluginの使い方を理解したり、使わなさそうなpluginを消したり、pluginの設定を追加したりしました。@thincaさんに教えてもらったやりかたで英単語をさっくり引けるようになりました。あと40個くらいわかってないのがありますががんがります。
 
-* [@hamaco](http://twitter.com/hamaco): [.vimrc](https://github.com/hamaco/dotfiles/dot.vimrc)の設定見直したりしてました。特にneocomplcacheの設定が古すぎて酷かった…… あと自分含めてなんであんなにVimmerってシャイなんですか? Vimで全てを語らないといけない縛りがあるとか? 
+* [@hamaco](http://twitter.com/hamaco): [.vimrc](https://github.com/hamaco/dotfiles/blob/master/dot.vimrc)の設定見直したりしてました。特にneocomplcacheの設定が古すぎて酷かった…… あと自分含めてなんであんなにVimmerってシャイなんですか? Vimで全てを語らないといけない縛りがあるとか? 
 
 * ...: ...
 
