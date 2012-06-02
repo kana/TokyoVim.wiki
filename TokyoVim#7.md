@@ -8,7 +8,7 @@
 
 ## 参加者の声
 
-* [@kana1](http://twitter.com/kana1): ...
+* [@kana1](http://twitter.com/kana1): [gitで最近のログを振り返るエイリアスを補強](https://github.com/kana/config/compare/a97ca68fcd...b2ede6b627)したり[vim-operator-userのバグを修正](https://github.com/kana/vim-operator-user/compare/51176c890e...1d51271383)したり[対象範囲を逆順にするoperatorを追加](https://github.com/kana/config/compare/b2ede6b627...94481d28fe)したり[えびさんのfoldが勝手に閉じられちゃう問題](https://twitter.com/ebc_2in2crc/status/208827107621617664)の解決しそこねたりしました。でも一番頑張ったのはNetHackです。
 * ...: ...
 
 
@@ -26,4 +26,5 @@
 
 ### Try
 
+* プロジェクターの有効活用。
 * ...
