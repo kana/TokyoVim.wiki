@@ -11,6 +11,9 @@
 * [@kana1](http://twitter.com/kana1): [gitで最近のログを振り返るエイリアスを補強](https://github.com/kana/config/compare/a97ca68fcd...b2ede6b627)したり[vim-operator-userのバグを修正](https://github.com/kana/vim-operator-user/compare/51176c890e...1d51271383)したり[対象範囲を逆順にするoperatorを追加](https://github.com/kana/config/compare/b2ede6b627...94481d28fe)したり[えびさんのfoldが勝手に閉じられちゃう問題](https://twitter.com/ebc_2in2crc/status/208827107621617664)の解決しそこねたりしました。でも一番頑張ったのはNetHackです。
 
 * [@y_sumida](http://twitter.com/y_sumida): pluginの設定をコピペから見直したり[vinariseでバイナリファイルいじってあそんだり](https://twitter.com/y_sumida/status/208788983604453376)しました。vinarise便利です。
+
+* 私のGentoo力が足りないばかりにネットに繋げなかったので細かいタスクを消化してました([成果1](https://github.com/thinca/vim-showtime/compare/04ad2ca11b...0af4b1cc57) [成果2](https://github.com/thinca/vim-quickrun/commit/b35e8ec14ac6acc7cec6ca24c89f2a7a9a11290a) [成果3](https://github.com/thinca/vim-template/compare/95161c07b3...24687c1a59))。みんなもうちょっとしゃべってもバチは当たらないかと思います。
+
 * ...: ...
 
 
