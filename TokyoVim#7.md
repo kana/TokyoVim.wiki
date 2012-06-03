@@ -20,6 +20,8 @@
 
 * [@hamaco](http://twitter.com/hamaco): [.vimrc](https://github.com/hamaco/dotfiles/blob/master/dot.vimrc)の設定見直したりしてました。特にneocomplcacheの設定が古すぎて酷かった…… あと自分含めてなんであんなにVimmerってシャイなんですか? Vimで全てを語らないといけない縛りがあるとか? 
 
+* [@ebc_2in2crc](http://twitter.com/ebc_2in2crc): 更新をサボっていたプラグインのあぷで & .vimrc の整理をしました。入力補完系のプラグインを見直しが上手くいって、入力効率はかなり改善できました。一方、勝手に fold される問題で [@kana1](http://twitter.com/kana1) さんに助けて頂いたり、ctags のオプションについて [@dice_zu](http://twitter.com/dice_zu) さんに教えて頂いたりと、本当に助かりました。
+
 * ...: ...
 
 
@@ -29,15 +31,17 @@
 
 ### Keep
 
-* ...
+* 開催時間がちょうどいい長さ
 
 ### Problem
 
 * 静かすぎ
 * 寡黙すぎた。俺(@umiyosh)が＞＜
+* 寡黙すぎた。私(@ebc_2in2crc)も＞＜
 
 ### Try
 
 * プロジェクターの有効活用。
 * もうちょっとしゃべる
 * ちょくせつ聞く
+* MBA のプロジェクター端子を持って行く
