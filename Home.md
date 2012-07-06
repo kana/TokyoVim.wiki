@@ -1,10 +1,10 @@
-* [[TokyoVim#8]]
-* [[TokyoVim#7]]
-* [[TokyoVim#6]]
-* [[TokyoVim#5]]
-* [[TokyoVim#4]]
-* [[TokyoVim#3]]
-* [[TokyoVim#2]]
-* [[TokyoVim#1]]
+* [[TokyoVim#8]] (2012-07-07)
+* [[TokyoVim#7]] (2012-06-02)
+* [[TokyoVim#6]] (2012-05-12)
+* [[TokyoVim#5]] (2012-04-07)
+* [[TokyoVim#4]] (2012-03-03)
+* [[TokyoVim#3]] (2012-02-11)
+* [[TokyoVim#2]] (2012-02-04)
+* [[TokyoVim#1]] (2012-01-28)
 
 * [[EventTemplate]]
