@@ -1,3 +1,4 @@
+* [[TokyoVim#8]]
 * [[TokyoVim#7]]
 * [[TokyoVim#6]]
 * [[TokyoVim#5]]
