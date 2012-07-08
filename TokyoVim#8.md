@@ -12,6 +12,8 @@
 * [@stupidGeek](http://twitter.com/stupidGeek): [微妙な緊張感でヘンな汗をかきました]
 * [@ebc_2in2crc](http://twitter.com/ebc_2in2crc): [もくもくしすぎましたが、目標が達成できて良かったです！]
 * [@thinca](http://twitter.com/thinca): vital.vim いじってました。割と捗った。
+* [@magicdrive](http://twitter.com/magicdrive): vimrcの整理をしていました。無理やり1000行にするのは邪道だなと悟れましたｗ
+
 
 ## KPT
 
@@ -26,3 +28,4 @@
 ### Try
 
 * 懇親会に挑戦
+* 積極的に質問する
