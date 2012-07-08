@@ -13,6 +13,7 @@
 * [@ebc_2in2crc](http://twitter.com/ebc_2in2crc): [もくもくしすぎましたが、目標が達成できて良かったです！]
 * [@thinca](http://twitter.com/thinca): vital.vim いじってました。割と捗った。
 * [@magicdrive](http://twitter.com/magicdrive): vimrcの整理をしていました。無理やり1000行にするのは邪道だなと悟れましたｗ
+* [@dice_zu](http://twitter.com/dice_zu): TweetVim on Androidで遊んでいました。リンクが標準ブラウザで開けるようになりました。
 
 
 ## KPT
