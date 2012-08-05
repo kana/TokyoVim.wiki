@@ -1,4 +1,3 @@
-
 ## 概要
 
 * 2012-08-04 13:00〜18:00
@@ -10,6 +9,7 @@
 ## 参加者の声
 
 * [@kana1](http://twitter.com/kana1): [ハトクラ用ツールの微調整や機能追加](https://github.com/kana/hatokurandom/compare/534d8a0506...70c3c04814)を終えて満足した後は[Newスーパーマリオブラザーズ2](http://www.nintendo.co.jp/3ds/abej/)や[カルドセプト3DS](http://www.nintendo.co.jp/3ds/acbj/)をプレイしていました。
+* [@thinca](http://twitter.com/thinca): 遅刻+Windowsの環境整備でほとんど時間を使ってしまった。無念。
 * ...: ...
 
 
@@ -20,11 +20,15 @@
 ### Keep
 
 * スケジュールに合わせて事前にアラームを設定しておく手際の良さ。
+* 適度なおやつ。
+* プロジェクタの活用。
+* 懇親会。
 * ...
 
 ### Problem
 
 * 後半もずっともくもくしがち。
+* もくもくしすぎて質問聞き逃してた。
 * ...
 
 ### Try
