@@ -10,7 +10,7 @@
 
 * [@kana1](http://twitter.com/kana1): ...
 * [@thinca](http://twitter.com/thinca): [clojure 用のプラグイン](https://github.com/thinca/vim-ft-clojure)を作ってました。ハトクラ楽しかった！
-
+* ...: ...
 
 
 
