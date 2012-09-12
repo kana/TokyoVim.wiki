@@ -11,6 +11,7 @@
 * [@kana1](http://twitter.com/kana1): ...
 * [@thinca](http://twitter.com/thinca): [clojure 用のプラグイン](https://github.com/thinca/vim-ft-clojure)を作ってました。ハトクラ楽しかった！
 * [@dice_zu](http://twitter.com/dice_zu): MacVim用にneocomplcacheの設定をチューニングしました。ハトクラ楽しかった！
+* [@wiredool](http://twitter.com/wiredool): プラグインの更新をしました。ハトクラ楽しかった！
 * ...: ...
 
 
