@@ -8,7 +8,7 @@
 
 ## 参加者の声
 
-* [@kana1](http://twitter.com/kana1): ...
+* [@kana1](http://twitter.com/kana1): [矩形選択の痒い所に手を届かせる](https://github.com/kana/vim-niceblock)作業をしてました。
 * ...: ...
 
 
