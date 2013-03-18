@@ -10,6 +10,7 @@
 
 * [@kana1](http://twitter.com/kana1): ...
 * [@thinca](https://twitter.com/thinca): kana さんに Pull Request を送るテロなどをしました([その1](https://github.com/kana/vim-submode/pull/4) [その2](https://github.com/kana/vim-submode/pull/5) [その3](https://github.com/kana/vim-submode/pull/6))。その他 Shougo さんの syntax に関する相談に乗るなど。
+* [@dice_zu](https://twitter.com/dice_zu): vimrcを地味に整理。dbextのsyntax問題が結局わからなかった…([とりあえず暫定対処中](https://github.com/daisuzu/dbext.vim/commit/7e6e0fdeff8f4682c5e1beddcf4163c02d8be06b#autoload/dbext.vim))
 * ...: ...
 
 
