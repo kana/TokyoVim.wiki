@@ -30,6 +30,7 @@
 ### Problem
 
 * プロジェクタを活用しようとするもMac用のアダプタがなかった
+ * MacBookのモデルによってmini display portの場合とthunderboltの場合がありそう
 * ...
 
 ### Try
