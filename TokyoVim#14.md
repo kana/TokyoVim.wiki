@@ -8,7 +8,7 @@
 
 ## 参加者の声
 
-* [@kana1](http://twitter.com/kana1): Lispのおかげで身体が引き締まり夏はビーチでモテモテです。
+* [@kana1](http://twitter.com/kana1): [Dice of Doom in JavaScript](http://kana.github.io/dice-of-doom-js/) を[めっちゃ改良](https://github.com/kana/dice-of-doom-js/compare/880bdcd9b9d71da75ebc33e1b71130b27446be7e...f0ce880da7f6673cc7302090ab74b1b77863792a)してました。
 * ...: ...
 
 
