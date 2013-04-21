@@ -12,6 +12,7 @@
 * [@supermomonga](http://twitter.com/supermomonga): 楽しかったです。お菓子食べてました。あとSidecar.vimというQuickLook的なプラグインを開発してました。
 * [@thinca](http://twitter.com/thinca): Vim の help の折り畳みを行うプラグインを作ってました。もう少しで公開できそう。
 * [@ShougoMatsu](http://twitter.com/ShougoMatsu): neocomplcacheの機能拡張と、vimshellのバグ修正をやりました。@kefir_さんと端末とVim, vimshellの話で超盛り上がりました。
+* [@kefir_](http://twitter.com/kefir_): 最近一部で[端末におけるclipboard poisoningの話題が盛り上がっていたので](http://www.reddit.com/r/netsec/comments/1bv359/dont_copypaste_from_website_to_terminal_demo/)、Vimサイドで安全策を講じる方法を検討していました。結局時間内にパッチは完成しなかった。
 * ...
 
 
@@ -31,6 +32,7 @@
 
 * プロジェクタを活用しようとするもMac用のアダプタがなかった
  * MacBookのモデルによってmini display portの場合とthunderboltの場合がありそう
+ * ↑コネクタの形が同じなのでたぶん大丈夫です。
 * ...
 
 ### Try
