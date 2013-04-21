@@ -13,6 +13,7 @@
 * [@thinca](http://twitter.com/thinca): Vim の help の折り畳みを行うプラグインを作ってました。もう少しで公開できそう。
 * [@ShougoMatsu](http://twitter.com/ShougoMatsu): neocomplcacheの機能拡張と、vimshellのバグ修正をやりました。@kefir_さんと端末とVim, vimshellの話で超盛り上がりました。
 * [@kefir_](http://twitter.com/kefir_): 最近一部で[端末におけるclipboard poisoningの話題が盛り上がっていたので](http://www.reddit.com/r/netsec/comments/1bv359/dont_copypaste_from_website_to_terminal_demo/)、Vimサイドで安全策を講じる方法を検討していました。結局時間内にパッチは完成しなかった。
+* [@dice_zu](http://twitter.com/dice_zu): vimrcを整理した。brewでインストールしたpythonのせいでvimが起動しなくなっていたので[pyenv](https://github.com/yyuu/pyenv)/[rbenv](https://github.com/sstephenson/rbenv)/[plenv](https://github.com/tokuhirom/plenv)/[luaenv](https://github.com/cehoffman/luaenv)/を入れてvimをビルドしてみた。vimと一緒にXQuartzが起動するようになってしまったので`launchctl unload -w /Library/LaunchAgents/org.macosforge.xquartz.startx.plist`で止めた。
 * ...
 
 
