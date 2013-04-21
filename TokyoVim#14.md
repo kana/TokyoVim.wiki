@@ -15,6 +15,7 @@
 * [@kefir_](http://twitter.com/kefir_): 最近一部で[端末におけるclipboard poisoningの話題が盛り上がっていたので](http://www.reddit.com/r/netsec/comments/1bv359/dont_copypaste_from_website_to_terminal_demo/)、Vimサイドで安全策を講じる方法を検討していました。結局時間内にパッチは完成しなかった。
 * [@dice_zu](http://twitter.com/dice_zu): vimrcを整理した。brewでインストールしたpythonのせいでvimが起動しなくなっていたので[pyenv](https://github.com/yyuu/pyenv)/[rbenv](https://github.com/sstephenson/rbenv)/[plenv](https://github.com/tokuhirom/plenv)/[luaenv](https://github.com/cehoffman/luaenv)/を入れてvimをビルドしてみた。vimと一緒にXQuartzが起動するようになってしまったので`launchctl unload -w /Library/LaunchAgents/org.macosforge.xquartz.startx.plist`で止めた。
 * [@rbtnn](http://twitter.com/rbtnn): これを書いていた。初めての方と顔合わせできてよかった。 > [unite-buildのbuilderを自作してみる。](http://qiita.com/items/270bcf94a8f588d3cd38)
+* [@yomi322](http://twitter.com/yomi322): [splash.vim](http://d.hatena.ne.jp/thinca/20130401/1364743096)をインストールしました。あとはvimrcをちょこっといじってました。楽しかったです。
 * ...
 
 
