@@ -16,6 +16,7 @@
 * [@dice_zu](http://twitter.com/dice_zu): vimrcを整理した。brewでインストールしたpythonのせいでvimが起動しなくなっていたので[pyenv](https://github.com/yyuu/pyenv)/[rbenv](https://github.com/sstephenson/rbenv)/[plenv](https://github.com/tokuhirom/plenv)/[luaenv](https://github.com/cehoffman/luaenv)/を入れてvimをビルドしてみた。vimと一緒にXQuartzが起動するようになってしまったので`launchctl unload -w /Library/LaunchAgents/org.macosforge.xquartz.startx.plist`で止めた。
 * [@rbtnn](http://twitter.com/rbtnn): これを書いていた。初めての方と顔合わせできてよかった。 > [unite-buildのbuilderを自作してみる。](http://qiita.com/items/270bcf94a8f588d3cd38)
 * [@yomi322](http://twitter.com/yomi322): [splash.vim](http://d.hatena.ne.jp/thinca/20130401/1364743096)をインストールしました。あとはvimrcをちょこっといじってました。楽しかったです。
+* [@Linda_pp](https://twitter.com/Linda_pp): [git-messenger.vim 書いた](http://rhysd.hatenablog.com/entry/2013/04/28/004151)．普段ネットでお世話になっている各位に挨拶できて良かった．
 * ...
 
 
