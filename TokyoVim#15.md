@@ -8,7 +8,7 @@
 
 ## 参加者の声
 
-* [@kana1](http://twitter.com/kana1): ...
+* [@kana1](http://twitter.com/kana1): [TokyoVim公式名札作成手順動画](http://gifboom.com/x/ca520861)を作成した!!!
 * ...: ...
 
 
