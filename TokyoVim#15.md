@@ -11,6 +11,8 @@
 * [@kana1](http://twitter.com/kana1): [TokyoVim公式名札作成手順動画](http://gifboom.com/x/ca520861)を作成した!!!
 * [@Linda_pp](https://twitter.com/Linda_pp): [clever-f.vim を改善](https://github.com/rhysd/clever-f.vim/commits/improve/stateful_against_mode)，[kana さんに vim-vspec がうまくいかない問題を解決してもらった](https://github.com/rhysd/dotfiles/blob/master/vimrc#L1987-1991)，TweetVim に小さいプルリクをした
 * [@thinca](https://twitter.com/thinca): [ft-clojureのissue対応](https://github.com/thinca/vim-ft-clojure/issues/10)、[ref.vimのpull req対応](https://github.com/thinca/vim-ref/pull/34)、[vital.vimの修正](https://github.com/vim-jp/vital.vim/compare/0e7c2b393d...8652e17894)などしました。当初の予定とは違ってしまった感だけどまあそれなり。
+* [@deris0126](https://twitter.com/deris0126): 自作Vim plugin([vim-rengbang](https://github.com/deris/vim-rengbang),[vim-textobj-enclosedsyntax](https://github.com/deris/vim-textobj-enclosedsyntax),[vim-fitcolumn](https://github.com/deris/vim-fitcolumn),[vim-textobj-headwordofline](https://github.com/deris/vim-textobj-headwordofline))
+のgif動画を作成し直したり、[vim-altr](https://github.com/kana/vim-altr)に[pull request](https://github.com/kana/vim-altr/pull/5)を送ったりしました。
 * ...: ...
 
 
