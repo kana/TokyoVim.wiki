@@ -13,6 +13,7 @@
 * [@thinca](https://twitter.com/thinca): [ft-clojureのissue対応](https://github.com/thinca/vim-ft-clojure/issues/10)、[ref.vimのpull req対応](https://github.com/thinca/vim-ref/pull/34)、[vital.vimの修正](https://github.com/vim-jp/vital.vim/compare/0e7c2b393d...8652e17894)などしました。当初の予定とは違ってしまった感だけどまあそれなり。
 * [@deris0126](https://twitter.com/deris0126): 自作Vim plugin([vim-rengbang](https://github.com/deris/vim-rengbang),[vim-textobj-enclosedsyntax](https://github.com/deris/vim-textobj-enclosedsyntax),[vim-fitcolumn](https://github.com/deris/vim-fitcolumn),[vim-textobj-headwordofline](https://github.com/deris/vim-textobj-headwordofline))
 のgif動画を作成し直したり、[vim-altr](https://github.com/kana/vim-altr)に[pull request](https://github.com/kana/vim-altr/pull/5)を送ったりしました。
+* [@supermomonga](https://twitter.com/supermomonga): [vimshell-pure.vim](http://supermomonga.com/2013/06/30/vimshell-pure-released/)というプラギンを作りました。あとvimshell-scopedalias.vimというプラギンを10%くらい作りました。
 * ...: ...
 
 
