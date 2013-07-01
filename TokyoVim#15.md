@@ -14,6 +14,7 @@
 * [@deris0126](https://twitter.com/deris0126): 自作Vim plugin([vim-rengbang](https://github.com/deris/vim-rengbang),[vim-textobj-enclosedsyntax](https://github.com/deris/vim-textobj-enclosedsyntax),[vim-fitcolumn](https://github.com/deris/vim-fitcolumn),[vim-textobj-headwordofline](https://github.com/deris/vim-textobj-headwordofline))
 のgif動画を作成し直したり、[vim-altr](https://github.com/kana/vim-altr)に[pull request](https://github.com/kana/vim-altr/pull/5)を送ったりしました。
 * [@supermomonga](https://twitter.com/supermomonga): [vimshell-pure.vim](http://supermomonga.com/2013/06/30/vimshell-pure-released/)というプラギンを作りました。あとvimshell-scopedalias.vimというプラギンを10%くらい作りました。
+* [@ebc_2in2crc](https://twitter.com/ebc_2in2crc): 古くなっていたプラグインのアップデートと陳腐化した設定を見直しました。vim-refは神ぷらぎん。
 * ...: ...
 
 
@@ -26,6 +27,7 @@
 * kana さんの問題解決力
 * ドーナツ力
 * 参加力
+* トイレ力
 * ...
 
 ### Problem
@@ -34,6 +36,7 @@
 * ebc_2in2crc さんとあまりお話できなかった
 * 成果発表タイムがなかった
 * 近くの方しかお話できなかった
+* 遠くの席の方とお話出来なかった
 * ...
 
 ### Try
