@@ -15,6 +15,7 @@
 のgif動画を作成し直したり、[vim-altr](https://github.com/kana/vim-altr)に[pull request](https://github.com/kana/vim-altr/pull/5)を送ったりしました。
 * [@supermomonga](https://twitter.com/supermomonga): [vimshell-pure.vim](http://supermomonga.com/2013/06/30/vimshell-pure-released/)というプラギンを作りました。あとvimshell-scopedalias.vimというプラギンを10%くらい作りました。
 * [@ebc_2in2crc](https://twitter.com/ebc_2in2crc): 古くなっていたプラグインのアップデートと陳腐化した設定を見直しました。vim-refは神ぷらぎん。
+* [@h0k0r0bi](https://twitter.com/h0k0r0bi): vim 初心者なので _vimrc をいじっていました。
 * ...: ...
 
 
@@ -37,9 +38,12 @@
 * 成果発表タイムがなかった
 * 近くの方しかお話できなかった
 * 遠くの席の方とお話出来なかった
+* ebc_2in2crc さんとしかあまりお話できなかった
+* 塩味のきいたおやつも用意したい
 * ...
 
 ### Try
 
 * 成果発表を定着させたい感
+* lingr 表示プロジェクタ（？）
 * ...
