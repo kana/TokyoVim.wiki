@@ -8,7 +8,7 @@
 
 ## 参加者の声
 
-* [@kana1](https://twitter.com/kana1): ...
+* [@kana1](https://twitter.com/kana1): [vim-vspecで:describeをネストできるようにしました](https://github.com/kana/vim-vspec/compare/ce3cf7859e...93dd46bfb2)。
 * ...: ...
 
 
