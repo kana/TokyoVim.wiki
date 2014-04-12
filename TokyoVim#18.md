@@ -9,7 +9,7 @@
 ## 参加者の声
 
 * [@kana1](https://twitter.com/kana1): [vim-vspecで:describeをネストできるようにしました](https://github.com/kana/vim-vspec/compare/ce3cf7859e...93dd46bfb2)。
-* [@thinca](https://twitter.com/thinca): ...
+* [@thinca](https://twitter.com/thinca): [threes.vim v1.4 リリース](https://github.com/thinca/vim-threes/tree/v1.4)、[vital.vim の乱数ライブラリをいじる](https://github.com/vim-jp/vital.vim/pull/158)など
 * [@Linda_pp](https://twitter.com/Linda_pp): ...
 * [@minty_opera](https://twitter.com/minty_opera): ...
 * [@J_Furuya](https://twitter.com/J_Furuya): ...
@@ -29,13 +29,18 @@
 ### Keep
 
 * 進捗報告。
+* インターネット。
 * ...
 
 ### Problem
 
 * HDMIケーブルが無かった。
+* おやつがほぼ無かった。
+* 遅刻率高い。
 * ...
 
 ### Try
 
+* おやつを持ってくる人は事前にハッシュタグなどで周知する。
+  * おやつを持ってこなかった要因として、集まりすぎると困るから、というのがあったので。
 * ...
