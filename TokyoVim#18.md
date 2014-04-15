@@ -10,7 +10,7 @@
 
 * [@kana1](https://twitter.com/kana1): [vim-vspecで:describeをネストできるようにしました](https://github.com/kana/vim-vspec/compare/ce3cf7859e...93dd46bfb2)。
 * [@thinca](https://twitter.com/thinca): [threes.vim v1.4 リリース](https://github.com/thinca/vim-threes/tree/v1.4)、[vital.vim の乱数ライブラリをいじる](https://github.com/vim-jp/vital.vim/pull/158)など
-* [@Linda_pp](https://twitter.com/Linda_pp): ...
+* [@Linda_pp](https://twitter.com/Linda_pp): 犬言語（[Dachs](https://github.com/rhysd/Dachs)）の[ファイルタイプシンタックスハイライト](https://github.com/rhysd/vim-dachs)つくった．`tmp2`が強かった．
 * [@minty_opera](https://twitter.com/minty_opera): ...
 * [@J_Furuya](https://twitter.com/J_Furuya): ...
 * [@dice_zu](https://twitter.com/dice_zu): [translategoogle.vim](https://github.com/daisuzu/translategoogle.vim)のドキュメント更新と機能追加
@@ -30,6 +30,8 @@
 
 * 進捗報告。
 * インターネット。
+* Vim集中講座 by マンボウ
+* 進捗発表は口頭でなく画面を出して見せる
 * ...
 
 ### Problem
@@ -37,12 +39,12 @@
 * HDMIケーブルが無かった。
 * おやつがほぼ無かった。
 * 遅刻率高い。
-* ハトクラができなかった
+* __ハトクラができなかった__
 * ...
 
 ### Try
 
 * おやつを持ってくる人は事前にハッシュタグなどで周知する。
   * おやつを持ってこなかった要因として、集まりすぎると困るから、というのがあったので。
-* ハトクラ
+* __ハトクラ__
 * ...
