@@ -12,7 +12,7 @@
 * [@cdepillabout](https://twitter.com/cdepillabout): ...
 * [@modsound](https://twitter.com/modsound): ...
 * [@Linda_pp](https://twitter.com/Linda_pp): [committia.vim](https://github.com/rhysd/committia.vim) をつくりました．
-* [@thinca](https://twitter.com/thinca): ...
+* [@thinca](https://twitter.com/thinca): Vim script のテスティングフレームワークの作成作業の続きをしていました。今月中にお披露目できるといいな…!
 * [@orga_chem](https://twitter.com/orga_chem): ...
 * [@rbtnn](https://twitter.com/rbtnn): [rabbit-ui.vim](https://github.com/rbtnn/rabbit-ui.vim)と[sekicoco.vim](https://github.com/rbtnn/sekicoco.vim)を作成してた。
 * [@dice_zu](https://twitter.com/dice_zu): [unite-notmuch](https://github.com/daisuzu/unite-notmuch)の機能追加と[紹介記事](http://daisuzu.hatenablog.com/entry/2014/06/14/164020)を書きました
@@ -28,12 +28,16 @@
 
 ### Keep
 
+* 中間での成果発表。
 * ...
 
 ### Problem
 
+* HDMIのみのマシンがプロジェクタに接続できなかった。
+* おやつがなかった。
 * ...
 
 ### Try
 
+* HDMIで接続できる環境を用意する。
 * ...
