@@ -8,7 +8,7 @@
 
 ## 参加者の声
 
-* [@kana1](https://twitter.com/kana1): ...
+* [@kana1](https://twitter.com/kana1): [シェフィの実装をよりビジュアル系に](https://github.com/kana/shephy-js/compare/5526ba11d8...69a8a8b460)してました。
 * ...: ...
 
 
@@ -18,10 +18,12 @@
 
 ### Keep
 
+* スマブラ
 * ...
 
 ### Problem
 
+* スマブラによる進捗妨害
 * ...
 
 ### Try
