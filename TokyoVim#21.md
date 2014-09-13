@@ -9,7 +9,7 @@
 ## 参加者の声
 
 * [@kana1](https://twitter.com/kana1): [シェフィの実装をよりビジュアル系に](https://github.com/kana/shephy-js/compare/5526ba11d8...69a8a8b460)してました。
-* [@Linda_pp](https://twitter.com/Linda_pp): [ユナイトビムソースプロトタイプ](https://github.com/rhysd/unite-stackoverflow.vim)
+* [@Linda_pp](https://twitter.com/Linda_pp): [ユナイトビムソースプロトタイプ](https://github.com/rhysd/unite-stackoverflow.vim)をつくりました．
 * ...: ...
 
 
